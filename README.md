@@ -1,4 +1,4 @@
-# piazza-dl
+# Piazza Resources 批量下载
 
 一个零依赖的油猴（Tampermonkey）脚本，在 Piazza 课程的 `Resources` 页面增加批量勾选、展开分页、关键词快选、保存到本地目录、触发浏览器/IDM 下载和直链导出功能。
 
