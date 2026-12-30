@@ -2,6 +2,7 @@
 // @name         piazza-dl
 // @namespace    https://github.com/FrozenYears/piazza-dl
 // @version      2.0.5
+// @license      MIT
 // @description  Piazza 课程 Resources 页面批量选择、展开分页、关键词快选、保存到本地目录、触发浏览器/IDM下载与解析直链
 // @homepageURL  https://github.com/FrozenYears/piazza-dl
 // @supportURL   https://github.com/FrozenYears/piazza-dl/issues
