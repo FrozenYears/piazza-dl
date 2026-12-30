@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         piazza-dl
+// @name         Piazza Resources 批量下载
 // @namespace    https://github.com/FrozenYears/piazza-dl
 // @version      2.0.5
 // @license      MIT
