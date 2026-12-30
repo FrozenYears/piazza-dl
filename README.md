@@ -38,3 +38,6 @@
 - 若切换到「油猴托管下载」时报错，可以把 Tampermonkey 设置模式调到「高级」，把「下载模式」改为 `Browser API`。
 - Firefox 和 Safari 不支持 `showDirectoryPicker`，「保存到目录」不可用，可以改用「触发下载」或「复制直链」。
 - 工具栏会自动跟着页面背景切换浅色和深色主题（兼容 Dark Reader）。切换到 `Course Information` 或 `Staff` 标签页时会自动隐藏，切回 `Resources` 时恢复。
+
+## LICENSE
+MIT
