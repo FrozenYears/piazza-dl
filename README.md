@@ -2,8 +2,6 @@
 
 一个零依赖的油猴（Tampermonkey）脚本，在 Piazza 课程的 `Resources` 页面增加批量勾选、展开分页、关键词快选、保存到本地目录、触发浏览器/IDM 下载和直链导出功能。
 
-已按 Piazza 现版 React 页面（`div.resource-section`、`#resourceLink_idx*`、`button#seeAllResources_*`）适配，并保留对经典表格布局的兼容。在 CS 101、SI140A.02、CS 100_2026、SI 120、SI 100B 五门课上确认过结构。
-
 ## 安装
 
 1. 在 Edge 或 Chrome 安装 [Tampermonkey](https://www.tampermonkey.net/)。
