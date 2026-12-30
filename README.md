@@ -1,4 +1,4 @@
-# Piazza Resources 批量下载助手
+# piazza-dl
 
 一个零依赖的油猴（Tampermonkey）脚本，在 Piazza 课程的 `Resources` 页面增加批量勾选、展开分页、关键词快选、保存到本地目录、触发浏览器/IDM 下载和直链导出功能。
 
@@ -7,7 +7,7 @@
 ## 安装
 
 1. 在 Edge 或 Chrome 安装 [Tampermonkey](https://www.tampermonkey.net/)。
-2. 打开 Tampermonkey 管理面板新建脚本，把 [piazza-resources-batch-downloader.user.js](./piazza-resources-batch-downloader.user.js) 的内容粘进去保存（`Ctrl + S`）。
+2. 点 [一键安装 piazza-dl.user.js](https://raw.githubusercontent.com/FrozenYears/piazza-dl/main/piazza-dl.user.js) 让 Tampermonkey 自动弹出安装页；也可以打开 [piazza-dl.user.js](./piazza-dl.user.js) 复制全文，在 Tampermonkey 管理面板新建脚本粘贴保存（`Ctrl + S`）。
 3. 打开任意课程的 `Resources` 页（`https://piazza.com/.../resources`），页面右下角会出现工具栏，每个文件左侧会出现复选框。
 
 ## 选择文件
